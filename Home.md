@@ -1,4 +1,4 @@
-[to hoge](hoge)
+[to hoge](#hoge)
 戦闘
 運試しをせよ1から6
 
